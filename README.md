@@ -23,10 +23,8 @@
 работы 24/7.
 
 ```bash
-sudo bash <(curl -sL https://raw.githubusercontent.com/ТВОЙ_НИК/tg-deepseek-bot/main/install.sh)
+sudo bash <(curl -sL https://raw.githubusercontent.com/bgkz-cmyk/tg-deepseek-bot/main/install.sh)
 ```
-
-(замени `ТВОЙ_НИК/tg-deepseek-bot` на свой путь на GitHub).
 
 **Что спросит скрипт:**
 1. URL репозитория (если не задан в файле) — вставляешь `https://github.com/.../tg-deepseek-bot`
